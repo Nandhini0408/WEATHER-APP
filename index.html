@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="top">
+
+            <h1>🌦 Weather App</h1>
+
+            <button id="themeBtn">🌙</button>
+
+        </div>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter city name"
+                onkeypress="handleEnter(event)"
+            >
+
+            <button onclick="getWeather()">
+                Search
+            </button>
+
+            <button onclick="getLocationWeather()">
+                📍
+            </button>
+
+        </div>
+
+        <div id="loader" class="loader"></div>
+
+        <div class="weather-box">
+
+            <h2 id="cityName"></h2>
+
+            <img id="icon" src="" alt="">
+
+            <p id="temp"></p>
+
+            <p id="desc"></p>
+
+            <p id="humidity"></p>
+
+            <p id="wind"></p>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,162 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to right,#4facfe,#00f2fe);
+    transition:0.5s;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:500px;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.search-box{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+input{
+    padding:12px;
+    width:60%;
+    border-radius:10px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+button{
+    padding:12px 16px;
+    border:none;
+    border-radius:10px;
+    background:#007bff;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+.weather-box{
+    margin-top:25px;
+}
+
+.weather-box img{
+    width:100px;
+}
+
+.weather-box p{
+    margin:8px 0;
+    font-size:18px;
+}
+
+.forecast{
+    margin-top:20px;
+    display:flex;
+    overflow-x:auto;
+    gap:10px;
+    padding-bottom:10px;
+}
+
+.card{
+    min-width:100px;
+    background:#f1f1f1;
+    padding:10px;
+    border-radius:10px;
+}
+
+.card img{
+    width:50px;
+}
+
+.loader{
+    display:none;
+    margin:20px auto;
+    border:5px solid #f3f3f3;
+    border-top:5px solid #007bff;
+    border-radius:50%;
+    width:40px;
+    height:40px;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+.dark{
+    background:#121212;
+    color:white;
+}
+
+.dark .container{
+    background:#1e1e1e;
+}
+
+.dark .card{
+    background:#333;
+}
+
+ul{
+    list-style:none;
+    margin-top:15px;
+}
+
+li{
+    padding:8px;
+    cursor:pointer;
+    border-bottom:1px solid #ccc;
+}
+
+li:hover{
+    background:#f1f1f1;
+}
+
+.sunny{
+    background:linear-gradient(to right,#f7971e,#ffd200);
+}
+
+.cloudy{
+    background:linear-gradient(to right,#757f9a,#d7dde8);
+}
+
+.rainy{
+    background:linear-gradient(to right,#4b79a1,#283e51);
+}
+
+@media(max-width:600px){
+
+    input{
+        width:100%;
+    }
+
+    .search-box{
+        flex-direction:column;
+    }
+}
